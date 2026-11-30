@@ -12,7 +12,8 @@ $link-color: #0d6efd;
 }
 
 // Manage Cookies in the account menu replaces CookieYes's floating revisit button
-.cky-btn-revisit-wrapper {
+// (body prefix outranks the equal-specificity rule CookieYes injects after this stylesheet)
+body .cky-btn-revisit-wrapper {
     display: none;
 }
 
